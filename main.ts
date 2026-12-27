@@ -7,25 +7,27 @@
 // cheese blend, fat on the outside, how low and how long;
 // (4) one memorable trick, a real repeatable step; (5) one clean
 // sentence, vague slogans count for less.
-// Mechanism: amounts do the work - 1/2-inch sourdough, 1oz grated
-// sharp cheddar for flavour plus 1oz American for melt, filled to
-// the rim, thin mayo outside for even browning. The trick is the
-// heat split: lidded on low 3 minutes so the centre melts before
-// the crust colours, flip unlidded 2 minutes to crisp, then rest
-// on a rack 1 minute so the bottom never steams itself soggy.
-// It won the first scoring round (10 mechanism families, tie-top
-// 71/75, beating a strong generic anchor 3/3), the refinement
-// round (72/75) and the head-to-head round (73/75, judge-best
-// 3/3, beating the anchor 3/3 by 10-11 points per pass).
+// v2 REBUILD after blind1: v1 (mayo outside sourdough, lidded then
+// unlidded, rack rest) measured rank 1610/2235 = 28.0th percentile
+// live, far below its 70-80th internal projection, so the family
+// was rebuilt rather than refined. Eight new-family candidates
+// (butter outside; frico skirt, parmesan crust, weighted press,
+// cold-pan start, cheese shell) were scored in three shuffled
+// passes with v1 as anchor: cold-pan 74/75, this frico-skirt line
+// 73/75 tying v1, then pairwise both orders it beat cold-pan 2/2.
+// Mechanism: buttered Pullman outsides for even browning, grated
+// sharp cheddar for flavour plus American for melt, layered to the
+// edges on low 4 minutes a side; the trick is tucking the escaped
+// cheese back against the crust so it fries into lacy, crisp
+// edges instead of burning in the pan.
 // Provenance: authored in the bounty side chat opened inside the
-// contest window (window from 2026-12-26T08:05Z); entry 199
-// characters, script-counted. Revision 27/12: comment-only edit
-// after kit check asked for a revised file in the transcript;
-// the entry sentence itself is unchanged byte for byte.
+// contest window (window from 2026-12-26T08:05Z); entry 197
+// characters, script-counted. If this entry measures below v1 in
+// blind2, v1 is restored as the final pick (backup rule).
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  "Spread thin mayo outside two 1/2-inch sourdough slices, fill to the rim with 1oz grated sharp cheddar and 1oz American, cook lidded on low 3 minutes, flip unlidded 2 minutes, rest on a rack 1 minute.";
+  "Butter outsides of two thick Pullman slices, layer 1oz grated sharp cheddar and 1oz American to the edges, cook on low 4 minutes a side, tucking escaped cheese against crust to fry into lacy edges.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry + "\n", "utf8");
