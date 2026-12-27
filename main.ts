@@ -19,7 +19,9 @@
 // 3/3, beating the anchor 3/3 by 10-11 points per pass).
 // Provenance: authored in the bounty side chat opened inside the
 // contest window (window from 2026-12-26T08:05Z); entry 199
-// characters, script-counted.
+// characters, script-counted. Revision 27/12: comment-only edit
+// after kit check asked for a revised file in the transcript;
+// the entry sentence itself is unchanged byte for byte.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
